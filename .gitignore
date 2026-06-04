@@ -1,0 +1,29 @@
+# IDE
+*.iml
+.idea/
+.kotlin/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
+local.properties
+/captures
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MNN models (large binary files, not needed for build)
+/models/
+
+# Third-party MNN (compiled/build artifacts only)
+/third_party/MNN/
+/third_party/MNN-master.zip
+
+# App build outputs
+app/build/
