@@ -35,7 +35,8 @@ set_target_properties(MNN PROPERTIES
         IMPORTED_LOCATION "${CMAKE_CURRENT_SOURCE_DIR}/../jniLibs/${ANDROID_ABI}/libMNN.so")
 
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
-        "${MNN_SOURCE_ROOT}/include")
+        "${MNN_SOURCE_ROOT}/include"
+        "${MNN_SOURCE_ROOT}/transformers/llm/engine/include")
 
 # Specifies libraries CMake should link to your target library. You
 # can link libraries from various origins, such as libraries defined in this
@@ -44,4 +45,5 @@ target_link_libraries(${CMAKE_PROJECT_NAME}
         # List libraries link to the target library
         MNN
         android
+        jnigraphics
         log)
